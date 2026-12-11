@@ -53,16 +53,6 @@
   interests: Graph Theory, Algorithms
   since: 2026.06. - Present
 
-- name: 김용승 (YongSeung Kim)
-  group: undergraduate
-  role: Undergraduate Research Assistant
-  img: /assets/img/people/yongseung-kim-profile.jpg
-  email: yong213@inha.edu
-  location: 하이테크관 1307호
-  website:
-  interests: Graph Theory, Algorithms
-  since: 2026.06. - Present
-
 - name: 박준홍 (Junhong Park)
   group: undergraduate
   role: Undergraduate Research Assistant
@@ -73,16 +63,6 @@
   interests: Graph Theory, Algorithms
   since: 2026.06. - Present
 
-- name: 김강호 (Kangho Kim)
-  group: undergraduate
-  role: Undergraduate Research Assistant
-  img: /assets/img/people/Kangho_Kim-profile.jpg
-  email: kgangho00@inha.edu
-  location: 하이테크관 1307호
-  website:
-  interests: Graph Theory, Algorithms
-  since: 2026.09. - Present
-
 - name: 김현겸 (Hyun Gyum Kim)
   group: undergraduate
   role: Undergraduate Research Assistant
@@ -92,27 +72,6 @@
   website:
   interests: Graph Theory, Algorithms
   since: 2026.09. - Present
-
-- name: 박재형 (Jaehyeong Park)
-  group: undergraduate
-  role: Undergraduate Research Assistant
-  img: /assets/img/people/Jaehyeong_Park-profile.jpg
-  email: jhp461@inha.edu
-  location: 하이테크관 1307호
-  website:
-  interests: Graph Theory, Algorithms
-  since: 2026.09. - Present
-
-# - name: 이지호 (Jiho Lee)
-#   group: undergraduate
-#   role: Undergraduate Research Assistant
-#   img: /assets/img/people/jiho_lee_profile.jpg
-#   email: jil256@ucsd.edu
-#   location: 하이테크관 1307호
-#   website:
-#   interests: Graph Theory, Algorithms
-#   since: 2026.11. - Present
-
 
 
 # # [3] 졸업생 (Alumni)
@@ -125,6 +84,20 @@
 #   location: 
 #   interests: 2024 Ph.D. Gradient
 
+- name: 박재형 (Undergrad)
+  group: alumni
+  period: 2026.09 - 2026.12
+  destination: Inha University
+
+- name: 김강호 (Undergrad)
+  group: alumni
+  period: 2026.09 - 2026.12
+  destination: Inha University
+
+- name: 김용승 (Undergrad)
+  group: alumni
+  period: 2026.06 - 2026.12
+  destination: Inha University
 
 - name: 김동준 (Undergrad)
   group: alumni
