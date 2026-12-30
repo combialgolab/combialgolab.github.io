@@ -4,7 +4,7 @@
 
 # [1] 교수님 정보
 - name: 안정호 (Jungho Ahn)
-  group: professor  
+  group: professor
   role: Assistant Professor
   img: /assets/img/people/prof-profile.jpg
   email: junghoahn@inha.ac.kr
@@ -43,16 +43,6 @@
   interests: Graph Theory, Algorithms
   since: 2026.03. - Present
 
-- name: 강동완 (Dongwan David Kang)
-  group: undergraduate
-  role: Undergraduate Research Assistant
-  img: /assets/img/people/dongwan-david-kang-profile.jpg
-  email: dvd0209@inha.edu
-  location: 하이테크관 1307호
-  website:
-  interests: Graph Theory, Algorithms
-  since: 2026.06. - Present
-
 - name: 박준홍 (Junhong Park)
   group: undergraduate
   role: Undergraduate Research Assistant
@@ -81,8 +71,18 @@
 #   img: /assets/img/alumni1.jpg
 #   email: minsupark@inha.ac.kr
 #   website:
-#   location: 
+#   location:
 #   interests: 2024 Ph.D. Gradient
+
+- name: 김상덕 (Undergrad)
+  group: alumni
+  period: 2026.03 - 2027.02
+  destination: Inha University
+
+- name: 강동완 (Undergrad)
+  group: alumni
+  period: 2026.06 - 2026.12
+  destination: Inha University
 
 - name: 박재형 (Undergrad)
   group: alumni

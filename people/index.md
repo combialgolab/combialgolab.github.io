@@ -205,7 +205,20 @@ show_sidebar: false
 <hr>
 {% endif %}
 
-{% assign alumni = site.data.people | where: "group", "alumni" %}
+{% comment %} 12개월 이상 활동한 Alumni만 표시 (시작월과 종료월 포함, 예: 2026.03 - 2027.02 = 12개월) {% endcomment %}
+{% assign alumni_all = site.data.people | where: "group", "alumni" %}
+{% assign alumni = "" | split: "" %}
+{% for member in alumni_all %}
+  {% assign dates = member.period | split: "-" %}
+  {% assign start = dates[0] | strip | split: "." %}
+  {% assign end = dates[1] | strip | split: "." %}
+  {% assign start_month = start[0] | times: 12 | plus: start[1] %}
+  {% assign end_month = end[0] | times: 12 | plus: end[1] %}
+  {% assign months = end_month | minus: start_month | plus: 1 %}
+  {% if months >= 12 %}
+    {% assign alumni = alumni | push: member %}
+  {% endif %}
+{% endfor %}
 {% if alumni.size > 0 %}
 <h2 class="title is-3">Alumni</h2>
 <div class="table-container">
